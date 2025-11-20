@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Fortress 2 — Полное руководство</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-overlay"></div>
+
+    <header class="header">
+        <div class="logo">
+            <!-- БЛОК ДЛЯ ЛОГО TF2 -->
+            <div class="logo-img">
+              <img src="Team_Fortress_2_style_logo.svg.png" alt="">
+            </div>
+            <span>TF2 FIND THE GAME</span>
+        </div>
+        <nav class="nav">
+            <a href="#about">О игре</a>
+            <a href="#mechanics">Механики</a>
+            <a href="#classes">Классы</a>
+            <a href="#modes">Режимы</a>
+            <a href="#features">Особенности</a>
+            <a href="#tips">Советы</a>
+        </nav>
+        
+    </header>
+
+    <main>
+        <!-- HERO БЛОК -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Team Fortress 2</h1>
+                <p>
+                    Командный шутер от первого лица, где девять уникальных классов 
+                    сражаются за контроль над точками, вагонетками и флагами. 
+                    Это не просто про стрельбу — это про командную работу, роли и стиль.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Узнать об игре</a>
+                    <a href="#classes" class="btn btn-outline">Классы</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- БЛОК ДЛЯ БОЛЬШОЙ КАРТИНКИ С КЛАССАМИ TF2 -->
+                <div class="hero-img-placeholder">
+                  <img src="tveyJuj99V4QfGdDmKHXKU.jpg" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- О ИГРЕ -->
+        <section id="about" class="section section-light">
+            <div class="section-inner">
+                <h2>Что такое Team Fortress 2?</h2>
+                <p>
+                    <strong>Team Fortress 2 (TF2)</strong> — это многопользовательский командный шутер от Valve. 
+                    Две команды — обычно RED и BLU — сталкиваются на картах с разными целями: 
+                    захват точек, сопровождение вагонетки, захват флага и многое другое.
+                </p>
+                <p>
+                    Главная фишка TF2 — это <strong>классовая система</strong>. 
+                    Каждый из девяти классов имеет свою роль, стиль игры, оружие и способности. 
+                    Успех зависит не только от твоего аима, но и от того, как команда сочетает классы.
+                </p>
+                <div class="image-row">
+                    <!-- КАРТИНКА 1: СКРИНШОТ МАТЧА -->
+                    <div class="img-block">
+                      <img src="TF2_screenshot.jpg" alt="">
+                    </div>
+                    <!-- КАРТИНКА 2: ЛОГО RED / BLU -->
+                    <div class="img-block">
+                      <img src="5szrogme5la61.jpg" alt="">
+                    </div>
+                    <!-- КАРТИНКА 3: СКРИНШОТ МЕНЮ -->
+                    <div class="img-block">
+                      <img src="GUI_Main_menu.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- МЕХАНИКИ -->
+        <section id="mechanics" class="section section-dark">
+            <div class="section-inner">
+                <h2>Основные механики игры</h2>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>Роли и классы</h3>
+                        <p>
+                            Все классы делятся на три группы:
+                        </p>
+                        <ul>
+                            <li><strong>Штурм</strong> — быстрый захват и давление (Scout, Soldier, Pyro)</li>
+                            <li><strong>Защита</strong> — удержание точек и линий (Demoman, Heavy, Engineer)</li>
+                            <li><strong>Поддержка</strong> — лечение, убийство ключевых целей, снайпинг (Medic, Sniper, Spy)</li>
+                        </ul>
+                        <p>
+                            В одной команде должно быть сбалансированное сочетание классов: фронтлайн, защита и поддержка.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Здоровье, урон и криты</h3>
+                        <ul>
+                            <li>У каждого класса своё максимальное здоровье (от 125 у Scout до 300 у Heavy).</li>
+                            <li>Оружие имеет разные типы урона: ближний, дробовой, взрывной, дистанционный.</li>
+                            <li>
+                                <strong>Криты</strong> — удары с повышенным уроном. Есть 
+                                случайные критические попадания и мини-криты от определённых условий и оружия.
+                            </li>
+                        </ul>
+                        <p>
+                            Понимание дистанции и своей «зоны комфорта» — ключ к выживанию.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid-3 mechanics-grid">
+                    <div class="card small">
+                        <h3>Аптечки и патроны</h3>
+                        <p>
+                            По карте раскиданы аптечки и ящики с патронами. Запомни их расположение — это спасёт тебе жизнь.
+                        </p>
+                        <!-- КАРТИНКА: АПТЕЧКА/ПАТРОНЫ -->
+                        <div class="img-block small">
+                          <img src="120px-Mediumhealth.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="card small">
+                        <h3>Респавн и время возрождения</h3>
+                        <p>
+                            После смерти ты попадаешь на респавн. Время возрождения зависит от режима и стадии раунда.
+                        </p>
+                        <!-- КАРТИНКА: РЕСПАВН КОМНАТА -->
+                        <div class="img-block small">
+                          <img class="spawn" src="dominic-a-g-shipman-2.jpg"  alt=""> 
+                        </div>
+                    </div>
+
+                    <div class="card small">
+                        <h3>Командная работа</h3>
+                        <p>
+                            Игра построена вокруг командного взаимодействия: защита медика, прикрытие инженера, инфа от скаута.
+                        </p>
+                        <!-- КАРТИНКА: КОМАНДА ДЕРЖИТ ТОЧКУ -->
+                        <div class="img-block small">
+                            <img class="spawn" src="400px-Cpwell02.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КЛАССЫ -->
+        <section id="classes" class="section section-light">
+            <div class="section-inner">
+                <h2>Классы в Team Fortress 2</h2>
+
+                <div class="class-group">
+                    <h3>Штурмовые классы</h3>
+                    <p class="group-desc">
+                        Эти классы отвечают за активный захват точек, давление на противника и быстрые фланги.
+                    </p>
+                    <div class="class-grid">
+                        <!-- SCOUT -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Scout</h4>
+                                <span class="class-role">Штурм • Мобильность</span>
+                            </div>
+                            <!-- КАРТИНКА SCOUT -->
+                            <div class="img-block class-img">
+                                <img src="scouut.jpg" alt="">
+                            </div>
+                            <p>
+                                Scout — самый быстрый класс в игре с двойным прыжком и низким здоровьем.
+                                Он идеально подходит для захвата точек и флага, а также для разведки позиций врага.
+                            </p>
+                            <ul>
+                                <li>Двойной прыжок</li>
+                                <li>Увеличенная скорость</li>
+                                <li>Бонус к захвату точек</li>
+                            </ul>
+                        </article>
+
+                        <!-- SOLDIER -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Soldier</h4>
+                                <span class="class-role">Штурм • Взрывной урон</span>
+                            </div>
+                            <!-- КАРТИНКА SOLDIER -->
+                            <div class="img-block class-img">
+                                <img src="soldieer.jpg" alt="">
+                            </div>
+                            <p>
+                                Soldier использует ракетницу, способен делать rocket-jump, 
+                                занимать высоту и наносить серьёзный урон по группам врагов.
+                            </p>
+                            <ul>
+                                <li>Rocket-jump для мобильности</li>
+                                <li>Мощный урон по зоне</li>
+                                <li>Универсален в атаке и защите</li>
+                            </ul>
+                        </article>
+
+                        <!-- PYRO -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Pyro</h4>
+                                <span class="class-role">Штурм • Ближний бой</span>
+                            </div>
+                            <!-- КАРТИНКА PYRO -->
+                            <div class="img-block class-img">
+                                <img src="pyyro.jpg" alt="">
+                            </div>
+                            <p>
+                                Pyro с огнемётом эффективен на ближней дистанции. 
+                                Может поджигать врагов, сбивать ракеты и гранаты воздухом и внезапно выходить из-за угла.
+                            </p>
+                            <ul>
+                                <li>Огнемёт с уроном по площади</li>
+                                <li>Отражение снарядов (airblast)</li>
+                                <li>Сильный в узких коридорах</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="class-group">
+                    <h3>Классы защиты</h3>
+                    <p class="group-desc">
+                        Эти классы лучше всего подходят для удержания точек, choke-точек и укреплённых позиций.
+                    </p>
+                    <div class="class-grid">
+                        <!-- DEMOMAN -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Demoman</h4>
+                                <span class="class-role">Защита • Взрывные ловушки</span>
+                            </div>
+                            <div class="img-block class-img">
+                                <img src="demmoman.jpg" alt="">
+                            </div>
+                            <p>
+                                Demoman использует гранатомёт и липкие мины. 
+                                Отличен для контроля choke-точек и уничтожения построек инженера.
+                            </p>
+                            <ul>
+                                <li>Липкие мины на ключевых позициях</li>
+                                <li>Мощный урон по группе</li>
+                                <li>Уничтожение построек инженера</li>
+                            </ul>
+                        </article>
+
+                        <!-- HEAVY -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Heavy</h4>
+                                <span class="class-role">Защита • Танкующий урон</span>
+                            </div>
+                            <div class="img-block class-img">
+                                <img src="heeavy.jpg" alt="">
+                            </div>
+                            <p>
+                                Heavy обладает наибольшим запасом здоровья и пулемётом с огромным уроном.
+                                Становится особенно силён под лечением медика.
+                            </p>
+                            <ul>
+                                <li>Очень много HP</li>
+                                <li>Сильный огонь подавления</li>
+                                <li>Комбо с Medic (übercharge)</li>
+                            </ul>
+                        </article>
+
+                        <!-- ENGINEER -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Engineer</h4>
+                                <span class="class-role">Защита • Постройки</span>
+                            </div>
+                            <div class="img-block class-img">
+                                <img src="engi.jpg" alt="">
+                            </div>
+                            <p>
+                                Engineer строит турели, телепорты и раздатчики. 
+                                Он создаёт опорные точки команды и обеспечивает патронами и лечением.
+                            </p>
+                            <ul>
+                                <li>Турели для защиты</li>
+                                <li>Телепорты для быстрого возврата</li>
+                                <li>Раздатчик с лечением и патронами</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="class-group">
+                    <h3>Классы поддержки</h3>
+                    <p class="group-desc">
+                        Поддержка усиливает команду, лечит союзников, снимает ключевые цели и работает из тени.
+                    </p>
+                    <div class="class-grid">
+                        <!-- MEDIC -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Medic</h4>
+                                <span class="class-role">Поддержка • Лечение</span>
+                            </div>
+                            <div class="img-block class-img">
+                                <img src="meedic.jpg" alt="">
+                            </div>
+                            <p>
+                                Medic лечит союзников, накапливает заряд ÜberCharge и может сделать союзника на время неуязвимым или супер-убийцей.
+                            </p>
+                            <ul>
+                                <li>Постоянное лечение</li>
+                                <li>ÜberCharge — ключевая мехника прорыва</li>
+                                <li>Цель №1 для врагов</li>
+                            </ul>
+                        </article>
+
+                        <!-- SNIPER -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Sniper</h4>
+                                <span class="class-role">Поддержка • Пики</span>
+                            </div>
+                            <div class="img-block class-img">
+                                <img src="sniper.jpg" alt="">
+                            </div>
+                            <p>
+                                Sniper убирает важных целей на расстоянии: медиков, демоменов, солдат. 
+                                Требует хорошего позиционирования и аима.
+                            </p>
+                            <ul>
+                                <li>One-shot хедшоты по ключевым целям</li>
+                                <li>Держит в страхе открытые пространства</li>
+                                <li>Уязвим в ближнем бою</li>
+                            </ul>
+                        </article>
+
+                        <!-- SPY -->
+                        <article class="class-card">
+                            <div class="class-header">
+                                <h4>Spy</h4>
+                                <span class="class-role">Поддержка • Саботаж</span>
+                            </div>
+                            <div class="img-block class-img">
+                                <img src="sspy.jpg" alt="">
+                            </div>
+                            <p>
+                                Spy может маскироваться под врага, становиться невидимым, 
+                                уничтожать турели инженера и делать бэкстабы с убийством с одного удара.
+                            </p>
+                            <ul>
+                                <li>Невидимость и маскировка</li>
+                                <li>Сапёр для уничтожения построек</li>
+                                <li>Бэкстабы по ключевым целям</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- РЕЖИМЫ -->
+        <section id="modes" class="section section-dark">
+            <div class="section-inner">
+                <h2>Режимы игры</h2>
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>Control Point (CP)</h3>
+                        <p>
+                            Команды сражаются за захват цепочки точек. 
+                            Одна команда атакует, другая защищается, или обе стороны пытаются захватить все точки.
+                        </p>
+                        <!-- КАРТИНКА: КАРТА С ТОЧКАМИ -->
+                        <div class="img-block medium">
+                            <img class="mapa" src="300px-Dustbowl_s2c2.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>King of the Hill (KOTH)</h3>
+                        <p>
+                            Есть одна центральная точка. Команда, которая удерживает её дольше, побеждает.
+                            Каждый захват запускает таймер команды.
+                        </p>
+                        <!-- КАРТИНКА: ЦЕНТРАЛЬНАЯ ТОЧКА -->
+                        <div class="img-block medium">
+                            <img class="mapa" src="300px-Koth_lakeside.jpg" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>Payload</h3>
+                        <p>
+                            Атакующая команда сопровождает вагонетку по рельсам до конца маршрута, 
+                            пока защитники пытаются остановить прогресс. 
+                            Игроки должны находиться рядом с вагонеткой, чтобы она двигалась.
+                        </p>
+                        <!-- КАРТИНКА: ВАГОНЕТКА -->
+                        <div class="img-block medium">
+                            <img class="mapa" src="300px-Pipeline.jpg" alt="">
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Capture the Flag (CTF)</h3>
+                        <p>
+                            У каждой команды есть свой «флаг» (информационный чемодан). 
+                            Задача — украсть чемодан врага и донести до своей базы, защитив свой.
+                        </p>
+                        <!-- КАРТИНКА: ЧЕМОДАН -->
+                        <div class="img-block medium">
+                            <img class="mapa" src="300px-Ctf_2fort_bridge_ss.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>Special режимы</h3>
+                        <p>
+                            В TF2 также есть необычные режимы: 
+                            Mann vs Machine (PvE против волн роботов), Halloween-карты, арена и другие фан-режимы.
+                        </p>
+                        <!-- КАРТИНКА: MANN VS MACHINE -->
+                        <div class="img-block medium">
+                            <img class="mapa" src="300px-Coal_Town_base.png" alt="">
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <h3>Карты и дизайн</h3>
+                        <p>
+                            Каждая карта имеет свой стиль, choke-точки, фланги и укрытия. 
+                            Изучение карты — важная часть мастерства игрока.
+                        </p>
+                        <!-- КАРТИНКА: ОБЩИЙ ВИД КАРТЫ -->
+                        <div class="img-block medium">
+                            <img class="mapa" src="560px-Upward_overview_with_lines.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ОСОБЕННОСТИ -->
+        <section id="features" class="section section-light">
+            <div class="section-inner">
+                <h2>Особенности Team Fortress 2</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Уникальный визуальный стиль</h3>
+                    <p>
+                        TF2 использует мультяшный, яркий и читаемый стиль. 
+                        По силуэтам можно отличить каждый класс, даже на расстоянии.
+                    </p>
+                    <!-- КАРТИНКА: ПРОМО АРТ -->
+                    <div class="img-block small">
+                        <img class="arts" src="artt.jpeg" alt="">
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Юмор и атмосфера</h3>
+                    <p>
+                        Игра серьёзная по механикам, но лёгкая по атмосфере: 
+                        смешные фразы персонажей, комиксы, юмор в описаниях предметов.
+                    </p>
+                    <!-- КАРТИНКА: КОМИКС TF2 -->
+                    <div class="img-block small">
+                        <img class="arts" src="300px-Catchup01.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Оружие и предметы</h3>
+                    <p>
+                        У каждого класса множество вариантов оружия, меняющих стиль игры: 
+                        больше мобильности, больше урона, полезные эффекты для команды.
+                    </p>
+                    <!-- КАРТИНКА: ИНВЕНТАРЬ -->
+                    <div class="img-block small">
+                        <img class="arts" src="invent.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Шапки и косметика</h3>
+                    <p>
+                        Культ шапок — визитная карточка TF2. 
+                        Косметические предметы позволяют настроить внешний вид персонажа как угодно.
+                    </p>
+                    <!-- КАРТИНКА: ШАПКИ -->
+                    <div class="img-block small">
+                        <img class="arts" src="hat.png" alt="">
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Торговля и экономика</h3>
+                    <p>
+                        Предметы можно обменивать с другими игроками, 
+                        а редкие шапки и необычные эффекты могут стоить огромных сумм.
+                    </p>
+                    <!-- КАРТИНКА: ТРЕЙД СКРИН -->
+                    <div class="img-block small">
+                        <img class="arts" src="Steam_trading.png" alt="">
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Сообщество и моды</h3>
+                    <p>
+                        TF2 живёт за счёт сообщества: кастомные сервера, карты, режимы, фан-проекты и турниры.
+                    </p>
+                    <!-- КАРТИНКА: КАСТОМНЫЙ СЕРВЕР -->
+                    <div class="img-block small">
+                        <img class="arts" src="500px-Simplified_Server_List.png" alt="">
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- СОВЕТЫ НОВИЧКАМ -->
+        <section id="tips" class="section section-dark">
+            <div class="section-inner">
+                <h2>Советы для новичков</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h3>1. Начни с простых классов</h3>
+                        <p>
+                            Для старта попробуй Soldier, Heavy или Pyro. 
+                            У них понятный геймплей и они хорошо подходят для изучения карт и темпа игры.
+                        </p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>2. Играй с командой</h3>
+                        <p>
+                            Следуй за медиком, помогай инженеру защищать постройки, 
+                            сообщай о spy и опасных позициях врага.
+                        </p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>3. Изучи карты</h3>
+                        <p>
+                            Знай, где аптечки, патроны, фланговые пути и choke-точки. 
+                            Это даст тебе огромное преимущество.
+                        </p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>4. Смотри демки и гайды</h3>
+                        <p>
+                            Посмотри, как играют опытные игроки на твоём классе. 
+                            Обрати внимание на позиционирование и тайминги.
+                        </p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>5. Настрой управление</h3>
+                        <p>
+                            Подгони чувствительность мыши, бинды и звук под себя. 
+                            Комфорт = лучшее исполнение.
+                        </p>
+                    </div>
+                    <div class="tip-card">
+                        <h3>6. Не бойся менять классы</h3>
+                        <p>
+                            Если команда застряла — попробуй другой класс. 
+                            Иногда один грамотный Spy или Engineer ломает всю оборону.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>
+            Неофициальный фан-сайт о Team Fortress 2. 
+            Все права на игру принадлежат Valve.
+        </p>
+    </footer>
+
+</body>
+</html>
